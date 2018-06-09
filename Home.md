@@ -1,0 +1,3 @@
+Welcome to the ProxyFight wiki!
+BBS管理用に作ったファイル。Cyber Syndromeのサイトからプロキシ情報を抜き出して.htaccessに吐き出して
+プロキシを制限するというもの
